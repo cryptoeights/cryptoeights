@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOAT COFFEE — Station of Flavors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Ticker Bar -->
+    <div class="ticker-bar">
+        <div class="ticker-content">
+            <span>🚂 SELAMAT DATANG DI KOAT COFFEE — STASIUN KOPI TERBAIK</span>
+            <span>☕ NIKMATI PERJALANAN RASA YANG TAK TERLUPAKAN</span>
+            <span>🎫 PROMO HARI INI: BELI 2 GRATIS 1 UNTUK SEMUA SIGNATURE BLEND</span>
+            <span>🚂 SELAMAT DATANG DI KOAT COFFEE — STASIUN KOPI TERBAIK</span>
+            <span>☕ NIKMATI PERJALANAN RASA YANG TAK TERLUPAKAN</span>
+            <span>🎫 PROMO HARI INI: BELI 2 GRATIS 1 UNTUK SEMUA SIGNATURE BLEND</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 50 50" width="42" height="42">
+                        <circle cx="25" cy="25" r="24" fill="#E8642C" stroke="#1B3A5C" stroke-width="1.5"/>
+                        <text x="25" y="20" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="Inter, sans-serif">KOAT</text>
+                        <text x="25" y="30" text-anchor="middle" fill="white" font-size="6" font-weight="400" font-family="Inter, sans-serif">COFFEE</text>
+                        <line x1="12" y1="34" x2="38" y2="34" stroke="white" stroke-width="0.8"/>
+                        <text x="25" y="41" text-anchor="middle" fill="white" font-size="4.5" font-weight="300" font-family="Inter, sans-serif">BY KAI</text>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">KOAT COFFEE</span>
+                    <span class="logo-sub">Station of Flavors</span>
+                </div>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Beranda</a>
+                <a href="#about" class="nav-link">Tentang</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#contact" class="nav-link">Kontak</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-elements">
+            <div class="train-track top-track"></div>
+            <div class="train-track bottom-track"></div>
+            <div class="steam steam-1"></div>
+            <div class="steam steam-2"></div>
+            <div class="steam steam-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">🚂</span>
+                <span>PLATFORM 1 — NOW BOARDING</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line-1">Perjalanan Rasa</span>
+                <span class="hero-line-2">Dimulai di Sini</span>
+            </h1>
+            <p class="hero-desc">Nikmati pengalaman kopi terbaik dengan nuansa kereta api klasik. Setiap cangkir adalah tiket menuju cita rasa yang luar biasa.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">
+                    <span class="btn-icon">🎫</span>
+                    Lihat Menu
+                </a>
+                <a href="#about" class="btn btn-secondary">Tentang Kami</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">Menu Pilihan</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Biji Kopi Lokal</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">⭐ 4.9</span>
+                    <span class="stat-label">Rating</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="coffee-cup-illustration">
+                <div class="cup-body">
+                    <div class="cup-window">
+                        <span class="window-text">KOAT</span>
+                    </div>
+                </div>
+                <div class="cup-steam">
+                    <div class="s1"></div>
+                    <div class="s2"></div>
+                    <div class="s3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-track">
+                <div class="scroll-train"></div>
+            </div>
+            <span>Scroll untuk jelajahi</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <span class="tag-line"></span>
+                    TENTANG KAMI
+                    <span class="tag-line"></span>
+                </span>
+                <h2 class="section-title">Stasiun Kopi<br>Pertama di Kota</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">🚂</div>
+                    <h3>Terinspirasi Kereta Api</h3>
+                    <p>KOAT COFFEE lahir dari kecintaan terhadap dunia perkeretaapian Indonesia. Setiap sudut kedai kami dihiasi dengan nuansa kereta api klasik yang penuh nostalgia.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">☕</div>
+                    <h3>Biji Kopi Pilihan</h3>
+                    <p>Kami hanya menggunakan biji kopi terbaik dari seluruh Nusantara. Dari Aceh Gayo hingga Toraja, setiap biji dipilih dengan penuh cinta dan perhatian.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🎫</div>
+                    <h3>Pengalaman Unik</h3>
+                    <p>Setiap kunjungan adalah perjalanan. Pesan kopi Anda seperti membeli tiket kereta — penuh antisipasi dan berakhir dengan kepuasan.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Kolaborasi KAI</h3>
+                    <p>Bangga berkolaborasi dengan PT Kereta Api Indonesia untuk menghadirkan pengalaman kopi yang terintegrasi dengan gaya hidup perjalanan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departure Board (Menu Section) -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">
+                    <span class="tag-line"></span>
+                    MENU KAMI
+                    <span class="tag-line"></span>
+                </span>
+                <h2 class="section-title">Papan<br>Keberangkatan Rasa</h2>
+                <p class="section-desc">Pilih destinasi rasa Anda hari ini</p>
+            </div>
+
+            <!-- Menu Filter Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="beverages">
+                    <span class="tab-icon">☕</span>
+                    Minuman
+                </button>
+                <button class="menu-tab" data-category="foods">
+                    <span class="tab-icon">🍽️</span>
+                    Makanan
+                </button>
+            </div>
+
+            <!-- Beverages Menu -->
+            <div class="menu-board" id="beverages">
+                <!-- Espresso Based -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">01</div>
+                        <div class="platform-info">
+                            <h3>Espresso Based</h3>
+                            <span class="platform-desc">Kopi berbasis espresso pilihan</span>
+                        </div>
+                        <div class="size-labels">
+                            <span title="Small">S</span>
+                            <span title="Regular">R</span>
+                            <span title="Large">L</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Americano</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">19K</span>
+                                <span class="price">19K</span>
+                                <span class="price">23K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cappuccino</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">—</span>
+                                <span class="price">23K</span>
+                                <span class="price">—</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Café Latte</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">23K</span>
+                                <span class="price">23K</span>
+                                <span class="price">28K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Creamy Latte</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">—</span>
+                                <span class="price">26K</span>
+                                <span class="price">31K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Non Coffee -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">02</div>
+                        <div class="platform-info">
+                            <h3>Non Coffee</h3>
+                            <span class="platform-desc">Minuman tanpa kopi</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>S</span>
+                            <span>R</span>
+                            <span>L</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Chocolate</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">19K</span>
+                                <span class="price">19K</span>
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Matcha</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">20K</span>
+                                <span class="price">20K</span>
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Klepon</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">20K</span>
+                                <span class="price">20K</span>
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Velvety</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices">
+                                <span class="price">20K</span>
+                                <span class="price">20K</span>
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coffee Milk -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">03</div>
+                        <div class="platform-info">
+                            <h3>Coffee Milk</h3>
+                            <span class="platform-desc">Susu kopi spesial</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                            <span>L</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item popular">
+                            <span class="item-name">Paris Van Java <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">25K</span>
+                                <span class="price">32K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item popular">
+                            <span class="item-name">Nismara <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">25K</span>
+                                <span class="price">32K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item popular">
+                            <span class="item-name">Magani <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">25K</span>
+                                <span class="price">32K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Butterscotch</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">25K</span>
+                                <span class="price">32K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Coconut</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">24K</span>
+                                <span class="price">29K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Koat OG</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">23K</span>
+                                <span class="price">28K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artisan Tea -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">04</div>
+                        <div class="platform-info">
+                            <h3>Artisan Tea</h3>
+                            <span class="platform-desc">Teh artisan pilihan</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Mango Pekoe</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">English Breakfast</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Berry Paradise</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Kombucha Dragon</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Kombucha Strawberry</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Kombucha Lavender</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Healthy Coffee -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">05</div>
+                        <div class="platform-info">
+                            <h3>Healthy Coffee</h3>
+                            <span class="platform-desc">Kopi sehat untuk tubuh</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                            <span>L</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item popular">
+                            <span class="item-name">Cinnamon Coffee <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">33K</span>
+                                <span class="price">37K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item popular">
+                            <span class="item-name">Ginger Coffee <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">33K</span>
+                                <span class="price">37K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Lemongrass Coffee</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices two-col">
+                                <span class="price">33K</span>
+                                <span class="price">37K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Signature Blend -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">06</div>
+                        <div class="platform-info">
+                            <h3>Signature Blend</h3>
+                            <span class="platform-desc">Racikan khas KOAT</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item popular">
+                            <span class="item-name">Red Bliss <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">29K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item popular">
+                            <span class="item-name">Like Biscuits <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">29K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item popular">
+                            <span class="item-name">Better Sweet <span class="star">⭐</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">29K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mocktail -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">07</div>
+                        <div class="platform-info">
+                            <h3>Mocktail</h3>
+                            <span class="platform-desc">Minuman segar racikan</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Luicy Smell</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cherry City</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sip and Savor</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Filter Coffee -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">08</div>
+                        <div class="platform-info">
+                            <h3>Filter Coffee</h3>
+                            <span class="platform-desc">Kopi filter manual</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">IDN Coffee</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Seasonal Coffee</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">30K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Juice -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">09</div>
+                        <div class="platform-info">
+                            <h3>Juice</h3>
+                            <span class="platform-desc">Jus buah segar</span>
+                        </div>
+                        <div class="size-labels">
+                            <span>R</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Strawberry</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional -->
+                <div class="menu-platform additional">
+                    <div class="platform-header">
+                        <div class="platform-number">+</div>
+                        <div class="platform-info">
+                            <h3>Additional</h3>
+                            <span class="platform-desc">Tambahan</span>
+                        </div>
+                    </div>
+                    <div class="menu-items additional-items">
+                        <div class="menu-item">
+                            <span class="item-name">Mineral Water</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">8K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Espresso Shot</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">8K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Ice Cube</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">3K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Oat Milk</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">7K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Foods Menu -->
+            <div class="menu-board hidden" id="foods">
+                <!-- Snack -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">01</div>
+                        <div class="platform-info">
+                            <h3>Snack</h3>
+                            <span class="platform-desc">Camilan pendamping kopi</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Mendoan</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">16K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Pisang Goreng Original</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">15K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">French Fries</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">17K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Dimsum</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">18K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Risol Mayo</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">19K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Tahu Bakso</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">18K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Tahu Cabe Garam</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">17K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cireng Ayam Pedas</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">18K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Bakso Bakar</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">19K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Corn Ribs</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">19K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Noodle -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">02</div>
+                        <div class="platform-info">
+                            <h3>Noodle</h3>
+                            <span class="platform-desc">Mie dan yamie pilihan</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item spicy">
+                            <span class="item-name">Spicy Chicken Noodle <span class="spicy-icon">🌶🌶🌶</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">21K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item spicy">
+                            <span class="item-name">Spicy Beef Noodle <span class="spicy-icon">🌶🌶🌶</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Yamie Chili Oil</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">22K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Yamie Manis/Gurih Pangsit</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">22K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Yamie Manis/Gurih Bakso</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-platform">
+                    <div class="platform-header">
+                        <div class="platform-number">03</div>
+                        <div class="platform-info">
+                            <h3>Main Course</h3>
+                            <span class="platform-desc">Hidangan utama</span>
+                        </div>
+                    </div>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="item-name">Crispy Chicken Sambal Koat</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">28K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Crispy Chicken Sambal Matah</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">28K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item spicy">
+                            <span class="item-name">Rice Bowl Chicken Spicy <span class="spicy-icon">🌶🌶🌶</span></span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">24K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Rice Bowl Gyudon Bulgogi</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">27K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Nasi Goreng Ayam</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Nasi Goreng Sapi</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">30K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sate Taichan</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">26K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Additional -->
+                <div class="menu-platform additional">
+                    <div class="platform-header">
+                        <div class="platform-number">+</div>
+                        <div class="platform-info">
+                            <h3>Additional</h3>
+                            <span class="platform-desc">Tambahan</span>
+                        </div>
+                    </div>
+                    <div class="menu-items additional-items">
+                        <div class="menu-item">
+                            <span class="item-name">Nasi Putih</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">6K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sambal Koat</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">4K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Sambal Matah</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">4K</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Extra Telur</span>
+                            <span class="item-dots"></span>
+                            <div class="item-prices one-col">
+                                <span class="price">4K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-note">
+                <p>⭐ = Menu Favorit &nbsp; | &nbsp; Harga dalam Rupiah (x1.000) &nbsp; | &nbsp; S = Small, R = Regular, L = Large</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <span class="tag-line"></span>
+                    GALERI
+                    <span class="tag-line"></span>
+                </span>
+                <h2 class="section-title">Momen di<br>Stasiun Kopi</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gi-1">
+                    <div class="gallery-placeholder">
+                        <span class="gp-icon">☕</span>
+                        <span class="gp-text">Espresso Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item gi-2">
+                    <div class="gallery-placeholder">
+                        <span class="gp-icon">🚂</span>
+                        <span class="gp-text">Interior Kereta</span>
+                    </div>
+                </div>
+                <div class="gallery-item gi-3">
+                    <div class="gallery-placeholder">
+                        <span class="gp-icon">🍽️</span>
+                        <span class="gp-text">Sajian Spesial</span>
+                    </div>
+                </div>
+                <div class="gallery-item gi-4">
+                    <div class="gallery-placeholder">
+                        <span class="gp-icon">🎫</span>
+                        <span class="gp-text">Suasana Cafe</span>
+                    </div>
+                </div>
+                <div class="gallery-item gi-5">
+                    <div class="gallery-placeholder">
+                        <span class="gp-icon">🌿</span>
+                        <span class="gp-text">Outdoor Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item gi-6">
+                    <div class="gallery-placeholder">
+                        <span class="gp-icon">🎵</span>
+                        <span class="gp-text">Live Music</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag">
+                    <span class="tag-line"></span>
+                    KONTAK
+                    <span class="tag-line"></span>
+                </span>
+                <h2 class="section-title">Temukan<br>Stasiun Kami</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Lokasi</h3>
+                    <p>Stasiun KOAT Coffee<br>Jl. Kereta Api No. 1<br>Indonesia</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Jam Operasional</h3>
+                    <p>Senin — Jumat: 07.00 — 22.00<br>Sabtu — Minggu: 08.00 — 23.00</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <h3>Hubungi Kami</h3>
+                    <p>Instagram: @koatcoffee<br>WhatsApp: +62 812 xxxx xxxx</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 50 50" width="36" height="36">
+                            <circle cx="25" cy="25" r="24" fill="#E8642C" stroke="#fff" stroke-width="1"/>
+                            <text x="25" y="20" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="Inter, sans-serif">KOAT</text>
+                            <text x="25" y="30" text-anchor="middle" fill="white" font-size="6" font-weight="400" font-family="Inter, sans-serif">COFFEE</text>
+                            <line x1="12" y1="34" x2="38" y2="34" stroke="white" stroke-width="0.8"/>
+                            <text x="25" y="41" text-anchor="middle" fill="white" font-size="4.5" font-weight="300" font-family="Inter, sans-serif">BY KAI</text>
+                        </svg>
+                    </div>
+                    <p>Station of Flavors — Perjalanan rasa dimulai di sini.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Beranda</a>
+                    <a href="#about">Tentang</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Galeri</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="train-animation">
+                    <div class="track-line"></div>
+                    <div class="moving-train">🚂</div>
+                </div>
+                <p>&copy; 2026 KOAT COFFEE by KAI. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
